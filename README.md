@@ -6,18 +6,15 @@
 
 ---
 
-## 🚀 Sobre mim
+## 👨‍💻 Sobre Mim
 
-Sou estudante de desenvolvimento Front-End, apaixonado por tecnologia e por criar interfaces modernas, responsivas e funcionais.  
-Estou focado em aprimorar minhas habilidades em:
+Sou **Ismael Quirino**, Desenvolvedor Front-End focado na construção de interfaces modernas, responsivas e bem estruturadas.
 
-- ✅ HTML5
-- ✅ CSS3
-- ✅ JavaScript
-- 🔄 Versionamento com Git e GitHub
-- 🎯 Boas práticas de desenvolvimento
+Tenho experiência prática com **HTML5, CSS3 e JavaScript**, aplicando boas práticas de desenvolvimento, organização semântica e princípios de responsividade para criar projetos bem estruturados e visualmente consistentes.
 
-Busco minha primeira oportunidade para atuar como Desenvolvedor Front-End e contribuir com projetos reais.
+Estou em constante evolução, aprofundando meus conhecimentos em desenvolvimento web e buscando oportunidades para aplicar minhas habilidades em projetos reais, contribuindo com soluções eficientes e bem organizadas.
+
+Meu foco é crescer profissionalmente na área de tecnologia, aprimorando tanto minhas habilidades técnicas quanto minha capacidade de resolver problemas e entregar resultados.
 
 ---
 
@@ -44,10 +41,9 @@ Busco minha primeira oportunidade para atuar como Desenvolvedor Front-End e cont
 
 ## 📌 Objetivos para 2026
 
-- 📚 Aprofundar em JavaScript
+- 📚 Aprimorar em JavaScript
 - ⚛️ Aprender React
 - 🌐 Construir projetos completos e responsivos
-- 💼 Conquistar minha primeira vaga como Dev Front-End
 
 ---
 
